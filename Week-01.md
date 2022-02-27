@@ -6,15 +6,19 @@ The week 1 branch of this repository contains the work for Week 1 Assignment of 
 ___
 * [Week 1 :: Design and Develop RESTful API with Spring Boot](https://github.com/up1/assignment-java-boot-camp/wiki/Week-01)
 
-**UI Flow Requirement**
-Colons can be used to align columns.
+**UI Flow Requirement**  
 
-|Actions       | 
-| ------------- |
-|       | 
-| col 2 is      | 
-| zebra stripes | 
+The UI Flow starts with a user searching for an item on an e-commerce website and ends with the user receiving a summary of their purchase.
 
+|UI Flow       | 
+|:------------- |
+|1. Search product by name| 
+|2. Choose a product| 
+|3. Show product detail| 
+|4. Add product to basket| 
+|5. Show data in basket| 
+|6. Checkout| 
+|7. Shipping| 
 
 ### Learn More
 ___
