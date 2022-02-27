@@ -26,8 +26,8 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 **APIs To Use** 
 |UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
 |:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
-|1.|GET|/catalog/{name}|This returns a list of products in from a catalog name so it can appear in search.  Example: /catalog/Adidas%20NMD|
-|2.|
+|1.|GET|/catalogs/{name}|This returns a list of products in from a catalog name so it can appear in search. >Example: /catalogs/Adidas%20NMD|
+|3.|GET|/products/{id}|This returns a product's details as a JSON object. 
 
 ### Work To Do:
 [Go to project](https://github.com/katroku/assignment-java-boot-camp/projects/1)
