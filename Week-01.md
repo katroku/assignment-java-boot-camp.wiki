@@ -39,16 +39,16 @@ ___
 |9.|PUT|/users/{id}|If payment is successful, this updates the user's cart with the product.  This should also reduce the stock of the product.| JSON | JSON |
 |8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| | JSON |  
 
-**Entities
+**Entities**
 * Product
 * Catalog
-* User 
- * Cart should a class within the User entity as 1 user should only have 1 cart anyway
-* Purchase
+* User
+  * Cart should a class within the User entity as 1 user should only have 1 cart anyway
+* Purchase (represents a transaction)
 
 
 **Current Implementation**
-* The application initiates with 3 unique products and 1 catalog object
+* The application initiates with 3 unique products and 1 catalog object.
 
   
 **Dependencies**
