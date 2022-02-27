@@ -23,6 +23,11 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 |9. Confirm to order| - |1. page updates user's payment info to 3rd party payment API  2. page gets response from 3rd party payment API |
 |10. Summary| Payslip summary page | 1. page displays the payment details |
 
-### Learn More
-___
-* [Go to repository wiki](https://github.com/katroku/assignment-java-boot-camp/wiki)
+**APIs To Use** 
+|UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
+|:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
+|1.|GET|/catalog/{name}|This returns a list of products in from a catalog name so it can appear in search.  Example: /catalog/Adidas%20NMD|
+|2.|
+
+### Work To Do:
+[Go to project](https://github.com/katroku/assignment-java-boot-camp/projects/1)
