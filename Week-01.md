@@ -23,6 +23,9 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 |9. Confirm to order| - |1. page updates user's payment info to 3rd party payment API  2. page gets response from 3rd party payment API |
 |10. Summary| Payslip summary page | 1. page displays the payment details |
 
+###Implementation
+___
+
 **APIs To Use** 
 |UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
 |:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
@@ -34,7 +37,29 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 |8.|GET|/payment/{id}|This gets the possible payment choices| | JSON |
 |9.|POST|/payment/{id}/users/{id}|This posts user's information to 3rd party payment API| JSON | JSON |
 |9.|PUT|/users/{id}|If payment is successful, this updates the user's cart with the product.  This should also reduce the stock of the product.| JSON | JSON |
-|8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| | JSON |
+|8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| | JSON |  
+
+**Entities
+* Product
+* Catalog
+* User 
+ * Cart should a class within the User entity as 1 user should only have 1 cart anyway
+* Purchase
+
+
+**Current Implementation**
+* The application initiates with 3 unique products and 1 catalog object
+
+  
+**Dependencies**
+* H2 Database
+* Spring Web
+* Spring Data JPA
+* Contract Stub Runner
+
+**Tests**  
+* No tests have been done
+
 
 
 
