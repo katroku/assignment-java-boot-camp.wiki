@@ -20,8 +20,8 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 |6. Checkout| - | - | 
 |7. Shipping| Checkout page with shipping form |1. page updates user's address|
 |8. Payment| Checkout page with payment form |1. page gets possible payment links|
-|9. Confirm to order| - |1. page updates user's payment info to 3rd party payment API. \n2.
-|10. Summaary| Payslip summary page |
+|9. Confirm to order| - |1. page updates user's payment info to 3rd party payment API  2. page gets response from 3rd party payment API |
+|10. Summary| Payslip summary page | 1. page displays the payment details |
 
 ### Learn More
 ___
