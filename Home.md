@@ -1,1 +1,1 @@
-Welcome to the assignment-java-boot-camp wiki!
+# assignment-java-boot-camp
