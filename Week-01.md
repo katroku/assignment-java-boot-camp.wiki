@@ -10,17 +10,17 @@ ___
 
 The UI Flow starts with a user searching for an item on an e-commerce website and ends with the user receiving a summary of their purchase.
 
-|UI Flow       |Web Page| Data to send to/from the server|
+|UI Flow       |Web Page| Page gets/updates data from/to the server|
 |:-------------|:-----------|:---------------------------|
-|1. Search product by name| Product search result|* page gets a list of products that can be specified by a name|
+|1. Search product by name| Product search result|1. page gets a list of products that can be specified by a name|
 |2. Choose a product| - | - |
-|3. Show product detail| Individual product page |* page gets a product's details|
-|4. Add product to basket| - |* page updates the user's cart|
-|5. Show data in basket| User basket page |
-|6. Checkout| - |
-|7. Shipping| Checkout page with shipping form |
-|8. Payment| Checkout page with payment form |
-|9. Confirm to order| - |
+|3. Show product detail| Individual product page |1. page gets a product's details|
+|4. Add product to basket| - |1. page updates the user's cart|
+|5. Show data in basket| User basket page |1. page gets the user's cart|
+|6. Checkout| - | - | 
+|7. Shipping| Checkout page with shipping form |1. page updates user's address|
+|8. Payment| Checkout page with payment form |1. page gets possible payment links|
+|9. Confirm to order| - |1. page updates user's payment info to 3rd party payment API. \n2.
 |10. Summaary| Payslip summary page |
 
 ### Learn More
