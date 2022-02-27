@@ -10,15 +10,18 @@ ___
 
 The UI Flow starts with a user searching for an item on an e-commerce website and ends with the user receiving a summary of their purchase.
 
-|UI Flow       | 
-|:------------- |
-|1. Search product by name| 
-|2. Choose a product| 
-|3. Show product detail| 
-|4. Add product to basket| 
-|5. Show data in basket| 
-|6. Checkout| 
-|7. Shipping| 
+|UI Flow       |Web Page|
+|:-------------|:-----------|
+|1. Search product by name| Product search result|
+|2. Choose a product| - |
+|3. Show product detail| Individual product page |
+|4. Add product to basket| - |
+|5. Show data in basket| User basket page |
+|6. Checkout| - |
+|7. Shipping| Checkout page with shipping form |
+|8. Payment| Checkout page with payment form |
+|9. Confirm to order| - |
+|10. Summaary| Payslip summary page |
 
 ### Learn More
 ___
