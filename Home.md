@@ -1,5 +1,4 @@
 # assignment-java-boot-camp
-___
 
 This repository contains all the work done during Java Boot Camp.  
 It contains the following branches:
