@@ -1,6 +1,6 @@
 ## Week 1 Assignment for Java Boot Camp
 
-The week 1 branch of this repository contains the work for Week 1 Assignment of Java Bootcamp.  It contains the project files to run a Spring Boot Project, mainly providing the APIs for the UI flow provided in the requirements.
+The week 1 branch of this repository contains the work for Week 1 Assignment of Java Bootcamp.  It contains the project files to run a Spring Boot Project, mainly providing the APIs for the UI flow provided in the requirements.  The tasks are listed in : [go to project](https://github.com/katroku/assignment-java-boot-camp/projects/1)
 
 ### Requirements
 ___
@@ -34,7 +34,7 @@ The UI Flow starts with a user searching for an item on an e-commerce website an
 |8.|GET|/payment/{id}|This gets the possible payment choices| | JSON |
 |9.|POST|/payment/{id}/users/{id}|This posts user's information to 3rd party payment API| JSON | JSON |
 |9.|PUT|/users/{id}|If payment is successful, this updates the user's cart with the product.  This should also reduce the stock of the product.| JSON | JSON |
-|8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| JSON | JSON |
+|8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| | JSON |
 
-### Work To Do:
-[Go to project](https://github.com/katroku/assignment-java-boot-camp/projects/1)
+
+
