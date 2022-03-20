@@ -12,21 +12,20 @@ desc.
 
 
 
-###Implementation
+### Implementation
 ___
 
 **APIs To Use** 
 |UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
 |:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
-|1.|GET|/catalogs/{name}|This returns a list of products in from a catalog name so it can appear in search. `Example: /catalogs/Adidas%20NMD`| - | JSON|
-|3.|GET|/products/{id}|This returns a product's details as a JSON object. `Example: /products/1`| - | JSON |
-|4.|PUT|/users/{id}|This updates the user's cart with the product| JSON | JSON |
-|5.|GET|/users/{id}/cart|This gets the user's current cart| | JSON |
-|7.|PUT|/users/{id}|This updates the user's address| JSON | JSON |
-|8.|GET|/payment/{id}|This gets the possible payment choices| | JSON |
-|9.|POST|/payment/{id}/users/{id}|This posts user's information to 3rd party payment API| JSON | JSON |
-|9.|PUT|/users/{id}|If payment is successful, this updates the user's cart with the product.  This should also reduce the stock of the product.| JSON | JSON |
-|8.|GET|/users/{id}/purchases/{id}|This gets the payment detail| | JSON |  
+|1.|POST|/cashbox/location/{id}|This allows the IoT device to update the location of the car assuming to hold the cashbox. | - | JSON|
+|3.|POST|/cashbox/{id}|This creates a cashbox object. ``| - | JSON |
+|4.|POST|/cashbox/status/{id}|This allows the transportation staff to update the status of the box.| JSON | JSON |
+|5.|POST|/tx/{id}|This allows the banker at a branch to update the amount of cash received from a cashbox with the specified id.| | JSON |
+|7.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | JSON |
+|8.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `{"data":"[{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]"}` |
+|9.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| JSON | JSON |
+|9.|POST|/currency/{id}| This allows FXHub to update the currency exchange rate with the specified id via HTTPS Webhook URL | JSON | JSON|
 
 **Entities**
 * CashBox
