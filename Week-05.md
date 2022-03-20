@@ -18,14 +18,14 @@ ___
 **APIs To Use** 
 |UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
 |:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
-|1.|POST|/cashbox/location/{id}|This allows the IoT device to update the location of the car assuming to hold the cashbox. | - | JSON|
-|3.|POST|/cashbox/{id}|This creates a cashbox object. ``| - | JSON |
-|4.|POST|/cashbox/status/{id}|This allows the transportation staff to update the status of the box.| JSON | JSON |
-|5.|POST|/tx/{id}|This allows the banker at a branch to update the amount of cash received from a cashbox with the specified id.| | JSON |
-|7.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | `{"data":"{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}"}` |
-|8.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `{"data":"[{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]"}` |
-|9.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| JSON | JSON |
-|9.|POST|/currency/{id}| This allows FXHub to update the currency exchange rate with the specified id via HTTPS Webhook URL | JSON | JSON|
+|1.|POST|/cashbox/location/{id}|This allows the IoT device to update the location of the car assuming to hold the cashbox. | JSON | JSON|
+|2.|POST|/cashbox/{id}|This creates a cashbox object. ``| JSON | JSON |
+|3.|POST|/cashbox/status/{id}|This allows the transportation staff to update the status of the box.| JSON | JSON |
+|4.|POST|/tx/{id}|This allows the banker at a branch to update the amount of cash received from a cashbox with the specified id.| JSON | JSON |
+|5.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | `{"data":"{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}"}` |
+|6.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `{"data":"[{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]"}` |
+|7.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| - | JSON |
+|8.|POST|/currency/{id}| This allows FXHub to update the currency exchange rate with the specified id via HTTPS Webhook URL | JSON | JSON|
 
 **Entities**
 * CashBox
