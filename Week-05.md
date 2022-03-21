@@ -6,12 +6,6 @@ The final branch of this repository contains the work for Week 5 Assignment of J
 ___
 * Unable to disclose
 
-**System Context Diagram**  
-
-desc.
-
-
-
 ### Implementation
 ___
 
