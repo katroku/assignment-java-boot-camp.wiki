@@ -23,10 +23,12 @@ ___
 
 **Entities**
 * CashBox
-
-
-**Current Implementation**
-* start with ?
+* CashBoxStatus
+* Cash
+* Address
+* Geo
+* Branch
+* Currency
 
   
 **Dependencies**
@@ -36,7 +38,12 @@ ___
 * Jackson
 
 **Tests**  
-* No tests have been done
+* Entity Repository Tests (Integration Testing)
+ * CashBoxRepositoryTest
+ * CashBoxStatusRepositoryTest
+ * GeoRepositoryTest
+* Api Tests (End-End Testing)
+ * CashBoxApiTest
 
 
 
