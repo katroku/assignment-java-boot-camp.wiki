@@ -18,7 +18,7 @@ ___
 |4.|POST|/tx/{id}|This allows the banker at a branch to update the amount of cash received from a cashbox with the specified id.| JSON | JSON |
 |5.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | `{"data":"{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}"}` |
 |6.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `{"data":"[{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]"}` |
-|7.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| - | JSON |
+|7.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| - | `{"id":1,"name":"YEN","exchangeRateToBaht":3.33}` |
 |8.|POST|/currency/{id}| This allows FXHub to update the currency exchange rate with the specified id via HTTPS Webhook URL | JSON | JSON|
 
 **Entities**
@@ -39,11 +39,13 @@ ___
 
 **Tests**  
 * Entity Repository Tests (Integration Testing)
- * CashBoxRepositoryTest
- * CashBoxStatusRepositoryTest
- * GeoRepositoryTest
+  * CashBoxRepositoryTest
+  * CashBoxStatusRepositoryTest
+  * GeoRepositoryTest
+  * CurrencyRepositoryTest
 * Api Tests (End-End Testing)
- * CashBoxApiTest
+  * CashBoxApiTest
+  * CurrencyApiTest
 
 
 
