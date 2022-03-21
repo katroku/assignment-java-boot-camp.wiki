@@ -19,7 +19,7 @@ ___
 |5.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | `{"data":"{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}"}` |
 |6.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `{"data":"[{\"id\":0,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]"}` |
 |7.|GET|/currency/{id} | This gets the exchange rate of the currency with the specified id.| - | `{"id":1,"name":"YEN","exchangeRateToBaht":3.33}` |
-|8.|POST|/currency/{id}| This allows FXHub to update the currency exchange rate with the specified id via HTTPS Webhook URL | JSON | JSON|
+|8.|POST|/currency/{id}| This allows FXHub to add or update the currency exchange rate with the specified id via HTTPS Webhook URL.  The id of saved currency record is dictated by the id specified in the url not in the JSON message. | `{"id":144,"name":"YEN", "exchangeRateToBaht":2.33}` | `{"id":144,"name":"YEN", "exchangeRateToBaht":2.33}` if there is no record with the specified id, the controller will create a new record. |
 
 **Entities**
 * CashBox
