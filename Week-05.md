@@ -12,9 +12,9 @@ ___
 **APIs To Use** 
 |UI Flow No.|Method|Url|Description| Sample Valid Request Body | Sample Valid Response Body|
 |:----------|:-----|:--|:----------|:--------------------------|:--------------------------|
-|1.|POST|/cashbox/{id}/location|This allows the IoT device to update the location of the car assuming to hold the cashbox. | JSON | JSON|
-|2.|POST|/cashbox/{id}|This creates a cashbox object.| JSON | JSON |
-|3.|POST|/cashbox/{id}/status|This allows the transportation staff to update the status of the box.| JSON | JSON |
+|1.|POST|/cashbox/{id}/location|This allows the IoT device to update the location of the car assuming to hold the cashbox. | `{"id":1, "coordinates":[123.4,123.5]}` | `{"id":1, "coordinates":[123.4,123.5]}`|
+|2.|POST|/cashbox/{id}|This creates a cashbox object.| `{"id":1}` (minimum data to send)| `{"id":1}` |
+|3.|POST|/cashbox/{id}/status|This allows the transportation staff to update the status of the box.| `{\"timestamp\":1.999199802E7,\"location\":1,\"locationStatus\":\"DISPATCHED\"}` | `{\"timestamp\":1.999199802E7,\"location\":1,\"locationStatus\":\"DISPATCHED\"}` |
 |4.|POST|/tx/{id}|This allows the banker at a branch to update the amount of cash received from a cashbox with the specified id.| JSON | JSON |
 |5.|GET|/cashbox/{id}|This gets a specific cashbox with the specified ID for the dashboard.`Example: /cashbox/0`| - | `{\"id\":0,\"cashList\":[{\"id\":1,\"currency\":{\"id\":444,\"name\":\"DOGE\",\"exchangeRateToBaht\":3000.33},\"amount\":3000.0}],\"sender\":{\"id\":1,\"name\":null,\"address\":null,\"totalCashAtBranch\":[]},\"recipient\":{\"id\":2,\"name\":null,\"address\":null,\"totalCashAtBranch\":[]},\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":1,\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}` |
 |6.|GET|/cashbox|This gets all cashboxes for the dashboard to calculate all the money within the branch. `Example: /cashbox`| - | `[{\"id\":0,\"cashList\":[{\"id\":1,\"currency\":{\"id\":444,\"name\":\"DOGE\",\"exchangeRateToBaht\":3000.33},\"amount\":3000.0}],\"sender\":{\"id\":1,\"name\":null,\"address\":null,\"totalCashAtBranch\":[]},\"recipient\":{\"id\":2,\"name\":null,\"address\":null,\"totalCashAtBranch\":[]},\"location\":{\"id\":1,\"coordinates\":[123.4,123.5]},\"statusList\":[{\"timestamp\":1.999199802E7,\"location\":1,\"locationStatus\":\"DISPATCHED\"}],\"timeCreated\":0}]` |
